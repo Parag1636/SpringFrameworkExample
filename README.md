@@ -2,9 +2,9 @@
 
 This project is a simple demonstration of Spring Framework Core features using:
 
-### ** IoC (Inversion of Control) Container
+### IoC (Inversion of Control) Container
 
-### ** Dependency Injection
+### Dependency Injection
 
 * Constructor Injection
 
