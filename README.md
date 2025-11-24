@@ -1,4 +1,6 @@
-#This project is a simple demonstration of Spring Framework Core features using:
+# Spring Framework – IoC Container Demo (Car & Bus Example)
+
+This project is a simple demonstration of Spring Framework Core features using:
 
 ### ** IoC (Inversion of Control) Container
 
